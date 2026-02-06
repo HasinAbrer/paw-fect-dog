@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Pawfect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6347',
+                        primaryHover: '#FF4500',
+                        secondary: '#FFA07A',
+                        dark: '#333333',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-secondary px-5 md:px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-white no-underline">PAWFECT</a>
+            <a href="index.html" class="text-white no-underline hover:text-dark transition-colors">← Back to Home</a>
+        </div>
+    </nav>
+
+    <section class="py-16 px-5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">Our Services</h1>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Professional care and services tailored to your dog's needs</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Service 1: Dog Walking -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&h=400&fit=crop" alt="Dog Walking" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h2 class="text-2xl font-bold text-dark mb-4">Dog Walking</h2>
+                        <p class="text-gray-600 mb-6">Professional dog walking services to keep your pup active and happy. Our experienced walkers provide individual attention and care during every walk.</p>
+                        <ul class="text-gray-600 mb-6 space-y-2">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>30-60 minute walks</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>GPS tracking available</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Photo updates after each walk</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl font-bold text-primary">$25<span class="text-base text-gray-500">/walk</span></span>
+                            <a href="contact.html" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-primaryHover transition-colors font-semibold no-underline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Pet Sitting -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800&h=400&fit=crop" alt="Pet Sitting" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h2 class="text-2xl font-bold text-dark mb-4">Pet Sitting</h2>
+                        <p class="text-gray-600 mb-6">Reliable pet sitting services when you're away. Your dog stays comfortable at home with personalized care and attention throughout the day.</p>
+                        <ul class="text-gray-600 mb-6 space-y-2">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Multiple daily visits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Feeding & medication administration</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Daily photo & video updates</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl font-bold text-primary">$45<span class="text-base text-gray-500">/day</span></span>
+                            <a href="contact.html" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-primaryHover transition-colors font-semibold no-underline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Grooming -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=800&h=400&fit=crop" alt="Grooming" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h2 class="text-2xl font-bold text-dark mb-4">Professional Grooming</h2>
+                        <p class="text-gray-600 mb-6">Full-service grooming to keep your dog looking and feeling their best. Our certified groomers provide gentle, stress-free grooming experiences.</p>
+                        <ul class="text-gray-600 mb-6 space-y-2">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Bath, brush & blow dry</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Haircut & styling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Nail trimming & ear cleaning</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl font-bold text-primary">$60<span class="text-base text-gray-500">/session</span></span>
+                            <a href="contact.html" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-primaryHover transition-colors font-semibold no-underline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Training -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?w=800&h=400&fit=crop" alt="Training" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h2 class="text-2xl font-bold text-dark mb-4">Dog Training</h2>
+                        <p class="text-gray-600 mb-6">Expert training programs for dogs of all ages. From basic obedience to advanced commands, we use positive reinforcement techniques.</p>
+                        <ul class="text-gray-600 mb-6 space-y-2">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Basic obedience training</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Behavior modification</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                <span>Customized training plans</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl font-bold text-primary">$80<span class="text-base text-gray-500">/hour</span></span>
+                            <a href="contact.html" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-primaryHover transition-colors font-semibold no-underline">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-8 text-center mt-16">
+        <p>&copy; 2026 Pawfect. All rights reserved.</p>
+    </footer>
+</body>
+</html>

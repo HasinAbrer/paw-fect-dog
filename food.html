@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food & Treats - Pawfect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-[#FFA07A] px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-white no-underline">PAWFECT</a>
+            <a href="index.html" class="text-white no-underline">← Back to Home</a>
+        </div>
+    </nav>
+
+    <section class="py-16 px-5">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-5xl font-bold text-center mb-8 text-[#FF6347]">Food & Treats</h1>
+            <p class="text-center text-gray-600 mb-12 text-lg">Nutritious meals and delicious treats for your pup</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=600" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Premium Kibble</h3>
+                        <p class="text-gray-600 mb-4">High-protein formula for active dogs</p>
+                        <p class="text-2xl font-bold text-[#FF6347] mb-4">$45.00</p>
+                        <button class="add-to-cart-btn w-full bg-[#FF6347] text-white py-3 rounded-lg hover:bg-[#FF4500] transition font-semibold" data-name="Premium Kibble" data-price="45.00" data-image="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=600">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Dental Chews</h3>
+                        <p class="text-gray-600 mb-4">Keeps teeth clean and breath fresh</p>
+                        <p class="text-2xl font-bold text-[#FF6347] mb-4">$22.00</p>
+                        <button class="add-to-cart-btn w-full bg-[#FF6347] text-white py-3 rounded-lg hover:bg-[#FF4500] transition font-semibold" data-name="Dental Chews" data-price="22.00" data-image="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1615751072497-5f5169febe17?w=600" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Organic Treats</h3>
+                        <p class="text-gray-600 mb-4">All-natural ingredients, grain-free</p>
+                        <p class="text-2xl font-bold text-[#FF6347] mb-4">$18.00</p>
+                        <button class="add-to-cart-btn w-full bg-[#FF6347] text-white py-3 rounded-lg hover:bg-[#FF4500] transition font-semibold" data-name="Organic Treats" data-price="18.00" data-image="https://images.unsplash.com/photo-1615751072497-5f5169febe17?w=600">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#333] text-white py-8 text-center">
+        <p>&copy; 2026 Pawfect. All rights reserved.</p>
+    </footer>
+
+    <script src="js/category.js"></script>
+</body>
+</html>
